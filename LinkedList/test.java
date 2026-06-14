@@ -86,7 +86,23 @@ public static Node deleteByValue(Node head, int value) {
     return head;
 }
 
-    public static void main(String[] args) {
+static Node insertHead(Node head,int val){
+    return new Node(val,head);
+}
+ 
+static Node insertTail(Node head,int val){
+    if(head==null){
+        return new Node(val);
+    }
+    Node temp=head;
+    while(temp.next!=null){
+        temp=temp.next;
+    }
+    Node newNode=new Node(val);
+    temp.next=newNode;
+    return head;
+}
+public static void main(String[] args) {
     int a[]={2,3,5,6};
     //Node y=new Node(a[3]);
     //System.out.println(y.data);
@@ -104,7 +120,11 @@ public static Node deleteByValue(Node head, int value) {
     // head=removeTail(head);
     // System.out.println(head.data);
 
-    head=deleteByValue(head,5);
+    //head=new Node(12,head);
+
+   // head=deleteByValue(head,5);
+
+   head=insertTail(head,24);
     Node temp = head;
 while (temp != null) {
     System.out.print(temp.data + " ");

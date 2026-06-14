@@ -1,4 +1,3 @@
-if(k==1){
-//     Node temp=head;
-//     return head;
-// }
+public static Node insertatTail(Node tail,int d){
+        
+    // }
